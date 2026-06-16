@@ -1,6 +1,6 @@
 # Simple Interest Calculator
 
-This project provides a shell script to calculate simple interest given principal amount, annual rate of interest, and time periodd.
+This project provides a shell script to calculate simple interest given principal amount, annual rate of interest, and time period.
 
 ## Features
 
